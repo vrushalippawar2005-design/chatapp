@@ -99,6 +99,7 @@ class _ChatScreenState extends State<ChatScreen> with WidgetsBindingObserver {
     encrypter = enc.Encrypter(enc.AES(key));
 
     final chatId = getChatId();
+    
 
     // FIXED: Reversed the query for Reverse ListView
     _messagesStream = _firestore
